@@ -1,0 +1,19 @@
+# Local private project config (WeChat DevTools)
+project.private.config.json
+
+# Build / preview artifacts
+preview/
+.screenshots/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.tmp
